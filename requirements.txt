@@ -5,7 +5,7 @@ h5netcdf
 h5py
 netcdf4
 pandas
-st-supabase-connection
+st-supabase-connection>=2.2.1
 numpy
 streamlit-aggrid
 streamlit-javascript
